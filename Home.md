@@ -7,7 +7,7 @@
 
 Visualization and retrieval of precomputed results can be performed through [HERE](https://stsnsn.github.io/ARSC/).
 <iframe>
-  src="https://USERNAME.github.io/REPO/index.html"
+  src="https://sysnsn.github.io/ARSC/index.html"
   width="80%"
   height="800"
   sandbox="allow-scripts allow-same-origin"
