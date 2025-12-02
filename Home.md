@@ -6,6 +6,14 @@
 **ARSC** (**A**mino-acid **R**esidue **S**toichiometry **C**alculator) is a lightweight command-line tool for quantifying elemental stoichiometry from protein FASTA files. It calculates the number of nitrogen (N), carbon (C), and sulfur (S) atoms contained in amino-acid side chains across all proteins, and also derives the average molecular weight of residues (AvgResMW).
 
 Visualization and retrieval of precomputed results can be performed through [HERE](https://stsnsn.github.io/ARSC/).
+<iframe
+  src="https://USERNAME.github.io/REPO/index.html"
+  width="80%"
+  height="800"
+  sandbox="allow-scripts allow-same-origin"
+  style="border:none;">
+</iframe>
+
 
 ---
 
