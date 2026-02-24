@@ -11,9 +11,27 @@
 These metrics follow the definitions used in
 Mende et al., *Nature Microbiology*, (2017). https://doi.org/10.1038/s41564-017-0008-3
 
-For more details, please visit [our wiki](https://github.com/stsnsn/quickARSC/wiki).
 ---
+## What is ARSC
+### Definition
+ARSC represents the average number of specific atoms—nitrogen (N), carbon (C), and sulfur (S)—found in the amino acid side chains of a protein or a whole proteome. 
 
+While the peptide backbone remains constant across all proteins, the elemental composition of the side chains varies significantly. ARSC provides a systematic way to quantify the "elemental investment" required to synthesize a given proteome.
+
+### Biological Significance: Elemental Constraints and Stoichiometry
+Microbial genomes and proteomes are not only shaped by functional requirements but are also strictly constrained by the elemental resource landscape. These stoichiometric traits serve as key proxies for understanding microbial evolution and ecology:
+
+- Genomic-Proteomic Linkage: Genomic GC content is strongly linked to proteomic stoichiometry. For instance, high GC content often correlates with increased nitrogen investment (N-ARSC), as GC-rich codons tend to encode amino acids with nitrogen-rich side chains.
+- Resource Optimization: In nutrient-limited environments (e.g., nitrogen-poor oligotrophic oceans), selection pressure drives shifts in genomic base composition and proteomic amino acid usage to minimize the investment of scarce resources.
+- Ecological Proxies: Variations in N- and C-ARSC reflect the metabolic strategies and environmental adaptations of prokaryotes. Higher values typically indicate greater atomic investment, often observed in resource-rich environments, while lower values reflect conservation strategies in resource-limited niches.
+
+- For more details, please check following articles:
+    - Baudouin-Cornu P, et al. (2001). Science. 293(5528):297–300.
+    - Mende DR, et al. (2017). Nat Microbiol. 2(10):1367–73.
+    - Getz EW, et al. (2018). mBio. 9(5):e01089-18.
+    - Gralka M, et al. (2023). Nat Microbiol. 8(10):1799–808.
+
+---
 ## Web Interface
 
 The static web interface is available at [https://stsnsn.github.io/quickARSC/](https://stsnsn.github.io/quickARSC/)
