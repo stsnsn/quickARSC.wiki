@@ -22,8 +22,7 @@ While the peptide backbone remains constant across all proteins, the elemental c
 Microbial genomes and proteomes are not only shaped by functional requirements but are also strictly constrained by the elemental resource landscape. These stoichiometric traits serve as key proxies for understanding microbial evolution and ecology:
 
 - Genomic-Proteomic Linkage: Genomic GC content is strongly linked to proteomic stoichiometry. For instance, high GC content often correlates with increased nitrogen investment (N-ARSC), as GC-rich codons tend to encode amino acids with nitrogen-rich side chains.
-- Resource Optimization: In nutrient-limited environments (e.g., nitrogen-poor oligotrophic oceans), selection pressure drives shifts in genomic base composition and proteomic amino acid usage to minimize the investment of scarce resources.
-- Ecological Proxies: Variations in N- and C-ARSC reflect the metabolic strategies and environmental adaptations of prokaryotes. Higher values typically indicate greater atomic investment, often observed in resource-rich environments, while lower values reflect conservation strategies in resource-limited niches.
+- Ecological Proxies: In nutrient-limited environments (e.g., nitrogen-poor oligotrophic oceans), selection pressure drives shifts in genomic base composition and proteomic amino acid usage to minimize the investment of scarce resources.
 
 - For more details, please check following articles:
     - [Baudouin-Cornu P, et al. (2001). Science. 293(5528):297–300.](https://doi.org/10.1126/science.1061052)
