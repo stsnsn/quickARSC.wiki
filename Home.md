@@ -162,7 +162,7 @@ Default format columns: query, N_ARSC, C_ARSC, S_ARSC, AvgResMW, TotalLenghth <b
 
 ## Citation
 Please cite following articles:
-- Nishino et al., *under revision*, (2026).
+- (to be added)
 - Mende et al., *Nature Microbiology*, (2017). https://doi.org/10.1038/s41564-017-0008-3
 
 ---
