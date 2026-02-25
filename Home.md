@@ -86,7 +86,7 @@ While we recommend providing protein FASTA files as input or explicitly using th
     - `--max-length` N : number of maximal amino acid length (default: None)
     - `--min-length` N : number of minimal amino acid length (default: None)
 
-- `-n` or `--nucleotide` : calculate GC content and ARSC values from nucleotide files (fna, fna.gz, fa, fa.gz, fasta, fasta.gz). Requires **[Prodigal](https://github.com/hyattpd/Prodigal)** to be installed in your PATH for gene prediction.
+- `-n` or `--nucleotide` : calculate **GC content** and **ARSC values** from nucleotide files (fna, fna.gz, fa, fa.gz, fasta, fasta.gz). Requires **[Prodigal](https://github.com/hyattpd/Prodigal)** to be installed in your PATH for gene prediction.
 
 
 ### Example
