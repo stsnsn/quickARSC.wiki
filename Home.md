@@ -24,7 +24,7 @@ Microbial genomes and proteomes are not only shaped by functional requirements b
 - Genomic-Proteomic Linkage: Genomic GC content is strongly linked to proteomic stoichiometry. For instance, high GC content often correlates with increased nitrogen investment (N-ARSC), as GC-rich codons tend to encode amino acids with nitrogen-rich side chains.
 - Ecological Proxies: In nutrient-limited environments (e.g., nitrogen-poor oligotrophic oceans), selection pressure drives shifts in genomic base composition and proteomic amino acid usage to minimize the investment of scarce resources.
 
-- For more details on the definitions and ecological applications of ARSC, please refer to the following articles:
+- For more details on the definitions and ecological applications of S-, C-, and N-ARSC, please refer to the following articles:
     - [Baudouin-Cornu P, et al. (2001). Science. 293(5528):297–300.](https://doi.org/10.1126/science.1061052)
     - [Mende DR, et al. (2017). Nat Microbiol. 2(10):1367–73.](https://doi.org/10.1038/s41564-017-0008-3)
     - [Getz EW, et al. (2018). mBio. 9(5):e01089-18.](https://doi.org/10.1128/mbio.01089-18)
