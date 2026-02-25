@@ -153,7 +153,7 @@ Default format columns: query, N_ARSC, C_ARSC, S_ARSC, AvgResMW, TotalLenghth <b
 #### Core Dependencies (Required)
 - **Python** >= 3.8
 - **Biopython** >= 1.79
-    - For a minimal setup without Prodigal, use the `--no-auto-detection` flag with amino acid inputs.
+    - For a minimal setup without Prodigal, use the `--no-auto-detection` option with amino acid inputs.
 
 #### Optional Dependencies
 - **[Prodigal](https://github.com/hyattpd/Prodigal)** >= 2.6.3: Required only for nucleotide mode to perform gene prediction.
