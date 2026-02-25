@@ -68,7 +68,7 @@ quickARSC <FASTA_FILE(faa/faa.gz) or input_dir/>
 ```
 For consistency with the package name, the command `quickARSC` is now available. We also maintain `arsc` as a shorter command for faster typing.
 
-While we recommend providing protein FASTA files as input or explicitly using the `--nucleotide` flag, quickARSC automatically detects nucleotide sequences and uses predicted amino acid sequences (requiring [Prodigal](https://github.com/hyattpd/Prodigal) in your PATH) by default; this feature can be disabled with the `--no-auto-detection` option.
+While we recommend providing protein FASTA files as input or explicitly using the `--nucleotide` flag, quickARSC automatically detects nucleotide sequences based on the character composition (ATGCUN > 95%) and uses predicted amino acid sequences (requiring [Prodigal](https://github.com/hyattpd/Prodigal) in your PATH) by default; this feature can be disabled with the `--no-auto-detection` option.
 
 - `-h` or `--help`    : show help message
 - `-v` or `--version` : show version
