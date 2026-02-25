@@ -14,9 +14,9 @@ Mende et al., *Nature Microbiology*, (2017). https://doi.org/10.1038/s41564-017-
 ---
 ## What is ARSC
 ### Definition
-ARSC represents the average number of atoms—nitrogen (N), carbon (C), and sulfur (S)—found in the amino acid side chains of a protein or a whole proteome. 
+ARSC represents the average number of atoms—nitrogen (N), carbon (C), and sulfur (S)—found in the side chains of a protein or a whole proteome. 
 
-While the peptide backbone remains constant across all proteins, the elemental composition of the side chains varies significantly. ARSC provides a systematic way to quantify the "elemental investment" required to synthesize a given proteome.
+While the peptide backbone remains constant across all proteins, the elemental composition of the side chains varies significantly. ARSC values provide a systematic way to quantify the "elemental investment" required to synthesize a given proteome.
 
 ### Biological Significance: Elemental Constraints and Stoichiometry
 Microbial genomes and proteomes are not only shaped by functional requirements but are also strictly constrained by the elemental resource landscape. These stoichiometric traits serve as key proxies for understanding microbial evolution and ecology:
