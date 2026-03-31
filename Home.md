@@ -25,11 +25,11 @@ Microbial genomes and proteomes are not only shaped by functional requirements b
 - Ecological Proxies: In nutrient-limited environments (e.g., nitrogen-poor oligotrophic oceans), selection pressure drives shifts in genomic base composition and proteomic amino acid usage to minimize the investment of scarce resources.
 
 - For more details on the ecological applications of S-, C-, and N-ARSC, please refer to the following articles:
-    - [Baudouin-Cornu P, et al. (2001). Science. 293(5528):297–300.](https://doi.org/10.1126/science.1061052)
-    - [Mende DR, et al. (2017). Nat Microbiol. 2(10):1367–73.](https://doi.org/10.1038/s41564-017-0008-3)
-    - [Getz EW, et al. (2018). mBio. 9(5):e01089-18.](https://doi.org/10.1128/mbio.01089-18)
-    - [Gralka M, et al. (2023). Nat Microbiol. 8(10):1799–808.](https://doi.org/10.1038/s41564-023-01458-z)
-    - [Nishino S, et al. (2026). MRA.](https://journals.asm.org/doi/10.1128/mra.00031-26)
+    - [Baudouin-Cornu et al., (2001) Science. 293(5528):297–300.](https://doi.org/10.1126/science.1061052)
+    - [Mende et al., (2017) Nat Microbiol. 2(10):1367–73.](https://doi.org/10.1038/s41564-017-0008-3)
+    - [Getz et al., (2018) mBio. 9(5):e01089-18.](https://doi.org/10.1128/mbio.01089-18)
+    - [Gralka et al., (2023) Nat Microbiol. 8(10):1799–808.](https://doi.org/10.1038/s41564-023-01458-z)
+    - [Nishino et al., (2026) MRA.](https://doi.org/10.1128/mra.00031-26)
 
 ---
 ## Web Interface
