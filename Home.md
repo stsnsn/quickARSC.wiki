@@ -4,7 +4,7 @@
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.17977582.svg)](https://doi.org/10.5281/zenodo.17977582)
 
 ---
-Announcement: [quickARSC: standalone package and web interface for profiling elemental stoichiometry of proteomes](https://doi.org/10.1128/mra.00031-26)
+[quickARSC: standalone package and web interface for profiling elemental stoichiometry of proteomes](https://doi.org/10.1128/mra.00031-26)
 ---
 
 **quickARSC** is [a lightweight command-line tool](https://pypi.org/project/arsc/) and [a web interface](https://stsnsn.github.io/quickARSC/) for quantifying elemental stoichiometry from protein FASTA files. It calculates the number of nitrogen (N), carbon (C), and sulfur (S) atoms per amino acid residue side chain (ARSC) across proteins or proteomes.
